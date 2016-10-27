@@ -1,9 +1,8 @@
 Welcome to the example-nodejs-express wiki!
 
 ### CASO DE USO 1
-| . | .|
-|----------------------|-------------------------------------------|
 |Id caso de uso:| R00 |
+|----------------------|-------------------------------------------|
 |Nombre caso de uso:| Crear Empleado |
 |Autor: | @Generated |
 |Actor:| |
