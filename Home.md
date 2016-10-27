@@ -18,7 +18,7 @@ Welcome to the example-nodejs-express wiki!
 
 
 ### CASO DE USO 1
-|  | |
+| Item | DescripciÃ³n |
 |----------------------|-------------------------------------------|
 |Id caso de uso:| R00 |
 |Nombre caso de uso:| Editar Empleado |
