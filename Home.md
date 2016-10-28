@@ -1,6 +1,15 @@
 Welcome to the example-nodejs-express wiki!
 
-### CASO DE USO 1
+
+# Tabla de contenidos
+-  [Entidad Empleado](#clase-empleado)
+    - [Crear empleado](#crear-empleado)
+    - [Consultar empleado](#consultar-empleado)
+    - [Editar empleado](#editar-empleado)
+    - [Borrar empleado](#borrar-empleado)
+
+
+### crear empleado
 | Item | DescripciÃ³n |
 |----------------------|-------------------------------------------|
 |Id caso de uso:| R00 |
@@ -65,11 +74,4 @@ Welcome to the example-nodejs-express wiki!
 |                        | 3. La aplicaciÃ³n eliminar Empleado.|
 |PostcondiciÃ³n:|  |
 |Caminos de excepciÃ³n ||
-
-# Tabla de contenidos
--  [Entidad Empleado](#clase-empleado)
-    - [Crear empleado](#crear-empleado)
-    - [Consultar empleado](#consultar-empleado)
-    - [Editar empleado](#editar-empleado)
-    - [Borrar empleado](#borrar-empleado)
 
