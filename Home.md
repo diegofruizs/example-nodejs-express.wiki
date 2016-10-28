@@ -1,4 +1,5 @@
 Welcome to the example-nodejs-express wiki!
+
 ### CASO DE USO 1
 | Item | DescripciÃ³n |
 |----------------------|-------------------------------------------|
@@ -67,8 +68,8 @@ Welcome to the example-nodejs-express wiki!
 
 # Tabla de contenidos
 -  [estudiante](#clase-estudiante)
-    - [Crear estudiantes](#crear-estudiantes)
-    - [Consultar estudiantes](#consultar-estudiantes/{id})
-    - [Editar estudiantes](#editar-estudiantes/{id})
-    - [Borrar estudiantes](#borrar-estudiantes)
+    - [Crear estudiante](#crear-estudiantes)
+    - [Consultar estudiante](#consultar-estudiantes/{id})
+    - [Editar estudiante](#editar-estudiantes/{id})
+    - [Borrar estudiante](#borrar-estudiantes)
 
