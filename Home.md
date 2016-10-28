@@ -6,7 +6,7 @@ Welcome to the example-nodejs-express wiki!
     - [Crear empleado](#uc-crear-empleado)
     - [Consultar empleado](#uc-consultar-empleado)
     - [Editar empleado](#uc-editar-empleado)
-    - [Borrar empleado](#uc-eliminar-empleado)
+    - [Eliminar empleado](#uc-eliminar-empleado)
 
 
 ### UC Crear empleado
