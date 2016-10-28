@@ -2,76 +2,76 @@ Welcome to the example-nodejs-express wiki!
 
 
 # Tabla de contenidos
--  [Entidad Empleado](#clase-empleado)
-    - [Crear empleado](#crear-empleado)
-    - [Consultar empleado](#consultar-empleado)
-    - [Editar empleado](#editar-empleado)
-    - [Borrar empleado](#borrar-empleado)
+-  [Entidad Estudiante](#clase-estudiante)
+    - [Crear estudiante](#uc-crear-estudiante)
+    - [Consultar estudiante](#uc-consultar-estudiante)
+    - [Editar estudiante](#uc-editar-estudiante)
+    - [Borrar estudiante](#uc-borrar-estudiante)
 
 
-### crear empleado
+### UC Crear estudiante
 | Item | DescripciÃ³n |
 |----------------------|-------------------------------------------|
 |Id caso de uso:| R00 |
-|Nombre caso de uso:| Crear Empleado |
+|Nombre caso de uso:| Crear Estudiante |
 |Autor: | @Generated |
 |Actor:| |
-|Resumen:| El actor crea Empleado en la aplicaciÃ³n |
+|Resumen:| El actor crea Estudiante en la aplicaciÃ³n |
 |PrecondiciÃ³n: | |
 |Curso bÃ¡sico de eventos:| 1. El usuario ingresa a la aplicaciÃ³n|
-|                        | 2. EL usuario selecciona la opciÃ³n de crear Empleado el formulario de registro se despliega.|
-|                        | 3. EL usuario digita la informaciÃ³n del formulario de Empleado con los campos de:  _id_  _name_  _edad_  _Fecha de nacimiento_ .|
-|                        | 4. Se guardan cambios de Empleado.|
+|                        | 2. EL usuario selecciona la opciÃ³n de crear Estudiante el formulario de registro se despliega.|
+|                        | 3. EL usuario digita la informaciÃ³n del formulario de Estudiante con los campos de:  _id_  _name_  _edad_  _Fecha de nacimiento_ .|
+|                        | 4. Se guardan cambios de Estudiante.|
 |PostcondiciÃ³n:|  |
 |Caminos de excepciÃ³n ||
 
 
 
-### CASO DE USO 1
+### UC Editar estudiante
 | Item | DescripciÃ³n |
 |----------------------|-------------------------------------------|
 |Id caso de uso:| R00 |
-|Nombre caso de uso:| Editar Empleado |
+|Nombre caso de uso:| Editar Estudiante |
 |Autor: | @Generated |
 |Actor:| |
-|Resumen:| El actor edita Empleado en la aplicaciÃ³n |
+|Resumen:| El actor edita Estudiante en la aplicaciÃ³n |
 |PrecondiciÃ³n: | |
 |Curso bÃ¡sico de eventos:| 1. El usuario ingresa a la aplicaciÃ³n|
-|                        | 2. EL usuario selecciona la opciÃ³n de editar Empleado el formulario de registro se despliega.|
-|                        | 3. EL usuario digita la informaciÃ³n del formulario de Empleado con los campos de:  _id_  _name_  _edad_  _Fecha de nacimiento_ .|
-|                        | 4. Se guardan cambios de Empleado.|
+|                        | 2. EL usuario selecciona la opciÃ³n de editar Estudiante el formulario de registro se despliega.|
+|                        | 3. EL usuario digita la informaciÃ³n del formulario de Estudiante con los campos de:  _id_  _name_  _edad_  _Fecha de nacimiento_ .|
+|                        | 4. Se guardan cambios de Estudiante.|
 |PostcondiciÃ³n:|  |
 |Caminos de excepciÃ³n ||
 
 
-### CASO DE USO 1
+### UC Consultar estudiante
 | Item | DescripciÃ³n |
 |----------------------|-------------------------------------------|
 |Id caso de uso:| R00 |
-|Nombre caso de uso:| Consultar Empleado |
+|Nombre caso de uso:| Consultar Estudiante |
 |Autor: | @Generated |
 |Actor:| |
-|Resumen:| El actor consulta Empleado en la aplicaciÃ³n |
+|Resumen:| El actor consulta Estudiante en la aplicaciÃ³n |
 |PrecondiciÃ³n: | |
 |Curso bÃ¡sico de eventos:| 1. El usuario ingresa a la aplicaciÃ³n|
-|                        | 2. EL usuario selecciona la opciÃ³n de listar Empleado.|
-|                        | 3. La aplicaciÃ³n muestra la informaciÃ³n de Empleado.|
+|                        | 2. EL usuario selecciona la opciÃ³n de listar Estudiante.|
+|                        | 3. La aplicaciÃ³n muestra la informaciÃ³n de Estudiante.|
 |PostcondiciÃ³n:|  |
 |Caminos de excepciÃ³n ||
 
 
-### CASO DE USO 1
+### UC Eliminar estudiante
 | Item | DescripciÃ³n |
 |----------------------|-------------------------------------------|
 |Id caso de uso:| R00 |
-|Nombre caso de uso:| Eliminar Empleado |
+|Nombre caso de uso:| Eliminar Estudiante |
 |Autor: | @Generated |
 |Actor:| |
-|Resumen:| El actor elimina Empleado en la aplicaciÃ³n |
+|Resumen:| El actor elimina Estudiante en la aplicaciÃ³n |
 |PrecondiciÃ³n: | |
 |Curso bÃ¡sico de eventos:| 1. El usuario ingresa a la aplicaciÃ³n|
-|                        | 2. EL usuario selecciona la opciÃ³n de eliminar Empleado.|
-|                        | 3. La aplicaciÃ³n eliminar Empleado.|
+|                        | 2. EL usuario selecciona la opciÃ³n de eliminar Estudiante.|
+|                        | 3. La aplicaciÃ³n eliminar Estudiante.|
 |PostcondiciÃ³n:|  |
 |Caminos de excepciÃ³n ||
 
