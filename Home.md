@@ -5,7 +5,7 @@ Welcome to the example-nodejs-express wiki!
 -  [Entidad Empleado](#clase-empleado)
 -  [Entidad Estudiante](#clase-estudiante)
 
-# UC para Entidad Empleado
+## UC para Entidad Empleado
 -  [Entidad Empleado](#clase-empleado)
     - [Crear empleado](#uc-crear-empleado)
     - [Consultar empleado](#uc-consultar-empleado)
