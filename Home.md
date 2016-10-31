@@ -1,16 +1,13 @@
-Welcome to the example-nodejs-express wiki!
 
+# Lista de entidades
+-  [Entidad Empleado](#entidad-empleado)
+-  [Entidad Estudiante](#entidad-estudiante)
 
-# Lista de clases
--  [Entidad Empleado](#clase-empleado)
--  [Entidad Estudiante](#clase-estudiante)
-
-## UC para Entidad Empleado
--  [Entidad Empleado](#clase-empleado)
-    - [Crear empleado](#uc-crear-empleado)
-    - [Consultar empleado](#uc-consultar-empleado)
-    - [Editar empleado](#uc-editar-empleado)
-    - [Eliminar empleado](#uc-eliminar-empleado)
+## Entidad Empleado
+ - [Crear empleado](#uc-crear-empleado)
+ - [Consultar empleado](#uc-consultar-empleado)
+ - [Editar empleado](#uc-editar-empleado)
+ - [Eliminar empleado](#uc-eliminar-empleado)
 
 
 ### UC Crear empleado
@@ -76,12 +73,11 @@ Welcome to the example-nodejs-express wiki!
 |PostcondiciÃ³n:|  |
 |Caminos de excepciÃ³n ||
 
-# UC para Entidad Estudiante
--  [Entidad Estudiante](#clase-estudiante)
-    - [Crear estudiante](#uc-crear-estudiante)
-    - [Consultar estudiante](#uc-consultar-estudiante)
-    - [Editar estudiante](#uc-editar-estudiante)
-    - [Eliminar estudiante](#uc-eliminar-estudiante)
+## Entidad Estudiante
+ - [Crear estudiante](#uc-crear-estudiante)
+ - [Consultar estudiante](#uc-consultar-estudiante)
+ - [Editar estudiante](#uc-editar-estudiante)
+ - [Eliminar estudiante](#uc-eliminar-estudiante)
 
 
 ### UC Crear estudiante
