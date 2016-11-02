@@ -1,7 +1,7 @@
 
 # Lista de entidades
--  [Entidad Empleado](#entidad-empleado-casos-de-uso)
--  [Entidad Estudiante](#entidad-estudiante-casos-de-uso)
+-  [Entidad Empleado](#entidad-empleado---casos-de-uso)
+-  [Entidad Estudiante](#entidad-estudiante---casos-de-uso)
 
 ## Entidad Empleado - Casos de Uso
  - [Crear empleado](#uc-crear-empleado)
