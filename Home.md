@@ -11,7 +11,7 @@
 
 
 ### UC Crear empleado
-| Item | DescripciÃÂ³n |
+| Item | DescripciÂ³n |
 |----------------------|-------------------------------------------|
 |Id caso de uso:| R0 |
 |Nombre caso de uso:| Crear Empleado |
