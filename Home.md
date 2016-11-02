@@ -3,7 +3,7 @@
 -  [Entidad Empleado](#entidad-empleado)
 -  [Entidad Estudiante](#entidad-estudiante)
 
-## Entidad Empleado
+## Entidad Empleado - Casos de Uso
  - [Crear empleado](#uc-crear-empleado)
  - [Consultar empleado](#uc-consultar-empleado)
  - [Editar empleado](#uc-editar-empleado)
@@ -73,7 +73,7 @@
 |PostcondiciÃ³n:|  |
 |Caminos de excepciÃ³n ||
 
-## Entidad Estudiante
+## Entidad Estudiante - Casos de Uso
  - [Crear estudiante](#uc-crear-estudiante)
  - [Consultar estudiante](#uc-consultar-estudiante)
  - [Editar estudiante](#uc-editar-estudiante)
