@@ -11,7 +11,7 @@
 
 
 ### UC Crear empleado
-| Item | DescripciÃ³n |
+| Item | DescripciÃÂ³n |
 |----------------------|-------------------------------------------|
 |Id caso de uso:| R0 |
 |Nombre caso de uso:| Crear Empleado |
@@ -28,7 +28,7 @@
 
 
 ### UC Editar empleado
-| Item | DescripciÃ³n |
+| Item | DescripciÃÂ³n |
 |----------------------|-------------------------------------------|
 |Id caso de uso:| R0 |
 |Nombre caso de uso:| Editar Empleado |
@@ -81,7 +81,7 @@
 
 
 ### UC Crear estudiante
-| Item | DescripciÃ³n |
+| Item | DescripciÃÂ³n |
 |----------------------|-------------------------------------------|
 |Id caso de uso:| R0 |
 |Nombre caso de uso:| Crear Estudiante |
@@ -98,7 +98,7 @@
 
 
 ### UC Editar estudiante
-| Item | DescripciÃ³n |
+| Item | DescripciÃÂ³n |
 |----------------------|-------------------------------------------|
 |Id caso de uso:| R0 |
 |Nombre caso de uso:| Editar Estudiante |
