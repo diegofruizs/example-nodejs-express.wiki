@@ -8,7 +8,6 @@
  - [Editar empleado](#uc-editar-empleado)
  - [Eliminar empleado](#uc-eliminar-empleado)
 
-
 ### UC Crear empleado
 | Item | Descripcion |
 |----------------------|-------------------------------------------|
@@ -20,7 +19,7 @@
 |PrecondiciÃ³n: | |
 |Curso bÃ¡sico de eventos:| 1. El usuario ingresa a la aplicaciÃ³n|
 |                        | 2. EL usuario selecciona la opciÃ³n de crear Empleado el formulario de registro se despliega.|
-|                        | 3. EL usuario digita la informaciÃ³n del formulario de Empleado con los campos de:  _id_ ,  _name_ ,  _edad_ ,  _Fecha de nacimiento_ , .|
+|                        | 3. EL usuario digita la informaciÃ³n del formulario de Empleado con los campos de:  _id_ , _name_ , _edad_ ,_Fecha de nacimiento_ |
 |                        | 4. Se guardan cambios de Empleado.|
 |PostcondiciÃ³n:|  |
 |Caminos de excepciÃ³n ||
@@ -32,7 +31,7 @@
 |Id caso de uso:| R0 |
 |Nombre caso de uso:| Editar Empleado |
 |Autor: | @Generated |
-|Actor:| |
+|Actor:| Cliente |
 |Resumen:| El actor edita Empleado en la aplicaciÃ³n |
 |PrecondiciÃ³n: | |
 |Curso bÃ¡sico de eventos:| 1. El usuario ingresa a la aplicaciÃ³n|
@@ -48,7 +47,7 @@
 |Id caso de uso:| R0 |
 |Nombre caso de uso:| Consultar Empleado |
 |Autor: | @Generated |
-|Actor:| |
+|Actor:| Cliente |
 |Resumen:| El actor consulta Empleado en la aplicaciÃ³n |
 |PrecondiciÃ³n: | |
 |Curso bÃ¡sico de eventos:| 1. El usuario ingresa a la aplicaciÃ³n|
@@ -63,7 +62,7 @@
 |Id caso de uso:| R0 |
 |Nombre caso de uso:| Eliminar Empleado |
 |Autor: | @Generated |
-|Actor:| |
+|Actor:| Cliente |
 |Resumen:| El actor elimina Empleado en la aplicaciÃ³n |
 |PrecondiciÃ³n: | |
 |Curso bÃ¡sico de eventos:| 1. El usuario ingresa a la aplicaciÃ³n|
@@ -78,7 +77,6 @@
  - [Editar estudiante](#uc-editar-estudiante)
  - [Eliminar estudiante](#uc-eliminar-estudiante)
 
-
 ### UC Crear estudiante
 | Item | Descripcion |
 |----------------------|-------------------------------------------|
@@ -90,7 +88,7 @@
 |PrecondiciÃ³n: | |
 |Curso bÃ¡sico de eventos:| 1. El usuario ingresa a la aplicaciÃ³n|
 |                        | 2. EL usuario selecciona la opciÃ³n de crear Estudiante el formulario de registro se despliega.|
-|                        | 3. EL usuario digita la informaciÃ³n del formulario de Estudiante con los campos de:  _id_ ,  _name_ ,  _teléfono_ , .|
+|                        | 3. EL usuario digita la informaciÃ³n del formulario de Estudiante con los campos de:  _id_ , _name_ ,_teléfono_ |
 |                        | 4. Se guardan cambios de Estudiante.|
 |PostcondiciÃ³n:|  |
 |Caminos de excepciÃ³n ||
@@ -102,7 +100,7 @@
 |Id caso de uso:| R0 |
 |Nombre caso de uso:| Editar Estudiante |
 |Autor: | @Generated |
-|Actor:| |
+|Actor:| Estudiante, Profesor |
 |Resumen:| El actor edita Estudiante en la aplicaciÃ³n |
 |PrecondiciÃ³n: | |
 |Curso bÃ¡sico de eventos:| 1. El usuario ingresa a la aplicaciÃ³n|
@@ -118,7 +116,7 @@
 |Id caso de uso:| R0 |
 |Nombre caso de uso:| Consultar Estudiante |
 |Autor: | @Generated |
-|Actor:| |
+|Actor:| Estudiante, Profesor |
 |Resumen:| El actor consulta Estudiante en la aplicaciÃ³n |
 |PrecondiciÃ³n: | |
 |Curso bÃ¡sico de eventos:| 1. El usuario ingresa a la aplicaciÃ³n|
@@ -133,7 +131,7 @@
 |Id caso de uso:| R0 |
 |Nombre caso de uso:| Eliminar Estudiante |
 |Autor: | @Generated |
-|Actor:| |
+|Actor:| Estudiante, Profesor |
 |Resumen:| El actor elimina Estudiante en la aplicaciÃ³n |
 |PrecondiciÃ³n: | |
 |Curso bÃ¡sico de eventos:| 1. El usuario ingresa a la aplicaciÃ³n|
