@@ -1,4 +1,7 @@
 
+		## CLASS: Estudiante	## CLASS: Empleado
+
+
 # Lista de entidades
 -  [Entidad Empleado](#entidad-empleado---casos-de-uso)
 -  [Entidad Estudiante](#entidad-estudiante---casos-de-uso)
