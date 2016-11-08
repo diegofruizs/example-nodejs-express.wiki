@@ -1,7 +1,3 @@
-
-		## CLASS: Estudiante	## CLASS: Empleado
-
-
 # Lista de entidades
 -  [Entidad Empleado](#entidad-empleado---casos-de-uso)
 -  [Entidad Estudiante](#entidad-estudiante---casos-de-uso)
@@ -19,12 +15,12 @@
 |Id caso de uso:| R0 |
 |Nombre caso de uso:| Crear Empleado |
 |Autor: | @Generated |
-|Actor:| |
+|Actor:| Cliente |
 |Resumen:| El actor crea Empleado en la aplicaciÃ³n |
 |PrecondiciÃ³n: | |
 |Curso bÃ¡sico de eventos:| 1. El usuario ingresa a la aplicaciÃ³n|
 |                        | 2. EL usuario selecciona la opciÃ³n de crear Empleado el formulario de registro se despliega.|
-|                        | 3. EL usuario digita la informaciÃ³n del formulario de Empleado con los campos de:  _id_  _name_  _edad_  _Fecha de nacimiento_ .|
+|                        | 3. EL usuario digita la informaciÃ³n del formulario de Empleado con los campos de:  _id_ ,  _name_ ,  _edad_ ,  _Fecha de nacimiento_ , .|
 |                        | 4. Se guardan cambios de Empleado.|
 |PostcondiciÃ³n:|  |
 |Caminos de excepciÃ³n ||
@@ -89,12 +85,12 @@
 |Id caso de uso:| R0 |
 |Nombre caso de uso:| Crear Estudiante |
 |Autor: | @Generated |
-|Actor:| |
+|Actor:| Estudiante, Profesor |
 |Resumen:| El actor crea Estudiante en la aplicaciÃ³n |
 |PrecondiciÃ³n: | |
 |Curso bÃ¡sico de eventos:| 1. El usuario ingresa a la aplicaciÃ³n|
 |                        | 2. EL usuario selecciona la opciÃ³n de crear Estudiante el formulario de registro se despliega.|
-|                        | 3. EL usuario digita la informaciÃ³n del formulario de Estudiante con los campos de:  _id_  _name_  _teléfono_ .|
+|                        | 3. EL usuario digita la informaciÃ³n del formulario de Estudiante con los campos de:  _id_ ,  _name_ ,  _teléfono_ , .|
 |                        | 4. Se guardan cambios de Estudiante.|
 |PostcondiciÃ³n:|  |
 |Caminos de excepciÃ³n ||
