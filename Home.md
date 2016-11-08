@@ -8,6 +8,7 @@
  - [Editar empleado](#uc-editar-empleado)
  - [Eliminar empleado](#uc-eliminar-empleado)
 
+
 ### UC Crear empleado
 | Item | Descripcion |
 |----------------------|-------------------------------------------|
@@ -19,7 +20,9 @@
 |PrecondiciÃ³n: | |
 |Curso bÃ¡sico de eventos:| 1. El usuario ingresa a la aplicaciÃ³n|
 |                        | 2. EL usuario selecciona la opciÃ³n de crear Empleado el formulario de registro se despliega.|
-|                        | 3. EL usuario digita la informaciÃ³n del formulario de Empleado con los campos de:  _id_ , _name_ , _edad_ ,_Fecha de nacimiento_ |
+|                        | 3. EL usuario digita la informaciÃ³n del formulario de Empleado con los campos de: _name_ ,
+_edad_ ,
+_fecha de nacimiento_
 |                        | 4. Se guardan cambios de Empleado.|
 |PostcondiciÃ³n:|  |
 |Caminos de excepciÃ³n ||
@@ -36,7 +39,7 @@
 |PrecondiciÃ³n: | |
 |Curso bÃ¡sico de eventos:| 1. El usuario ingresa a la aplicaciÃ³n|
 |                        | 2. EL usuario selecciona la opciÃ³n de editar Empleado el formulario de registro se despliega.|
-|                        | 3. EL usuario digita la informaciÃ³n del formulario de Empleado con los campos de:  _id_  _name_  _edad_  _Fecha de nacimiento_ .|
+|                        | 3. EL usuario digita la informaciÃ³n del formulario de Empleado con los campos de:  _id_  _name_  _edad_  _fecha de nacimiento_ .|
 |                        | 4. Se guardan cambios de Empleado.|
 |PostcondiciÃ³n:|  |
 |Caminos de excepciÃ³n ||
@@ -77,6 +80,7 @@
  - [Editar estudiante](#uc-editar-estudiante)
  - [Eliminar estudiante](#uc-eliminar-estudiante)
 
+
 ### UC Crear estudiante
 | Item | Descripcion |
 |----------------------|-------------------------------------------|
@@ -88,7 +92,8 @@
 |PrecondiciÃ³n: | |
 |Curso bÃ¡sico de eventos:| 1. El usuario ingresa a la aplicaciÃ³n|
 |                        | 2. EL usuario selecciona la opciÃ³n de crear Estudiante el formulario de registro se despliega.|
-|                        | 3. EL usuario digita la informaciÃ³n del formulario de Estudiante con los campos de:  _id_ , _name_ ,_teléfono_ |
+|                        | 3. EL usuario digita la informaciÃ³n del formulario de Estudiante con los campos de: _name_ ,
+_teléfono_
 |                        | 4. Se guardan cambios de Estudiante.|
 |PostcondiciÃ³n:|  |
 |Caminos de excepciÃ³n ||
