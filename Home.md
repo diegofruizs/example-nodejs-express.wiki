@@ -20,9 +20,7 @@
 |PrecondiciÃ³n: | |
 |Curso bÃ¡sico de eventos:| 1. El usuario ingresa a la aplicaciÃ³n|
 |                        | 2. EL usuario selecciona la opciÃ³n de crear Empleado el formulario de registro se despliega.|
-|                        | 3. EL usuario digita la informaciÃ³n del formulario de Empleado con los campos de: _name_ ,
-_edad_ ,
-_fecha de nacimiento_
+|                        | 3. EL usuario digita la informaciÃ³n del formulario de Empleado con los campos de: _name_ ,_edad_ ,_fecha de nacimiento_|                        
 |                        | 4. Se guardan cambios de Empleado.|
 |PostcondiciÃ³n:|  |
 |Caminos de excepciÃ³n ||
@@ -92,8 +90,7 @@ _fecha de nacimiento_
 |PrecondiciÃ³n: | |
 |Curso bÃ¡sico de eventos:| 1. El usuario ingresa a la aplicaciÃ³n|
 |                        | 2. EL usuario selecciona la opciÃ³n de crear Estudiante el formulario de registro se despliega.|
-|                        | 3. EL usuario digita la informaciÃ³n del formulario de Estudiante con los campos de: _name_ ,
-_teléfono_
+|                        | 3. EL usuario digita la informaciÃ³n del formulario de Estudiante con los campos de: _name_ ,_teléfono_|                        
 |                        | 4. Se guardan cambios de Estudiante.|
 |PostcondiciÃ³n:|  |
 |Caminos de excepciÃ³n ||
